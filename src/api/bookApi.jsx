@@ -1,4 +1,4 @@
-const API_BASE_URL = 'https://crudcrud.com/api/f72897bd481b499ca01ac3e15152213a/books';
+const API_BASE_URL = 'http://localhost:5000/api/books';
 
 export const bookApi = {
   // Get all books

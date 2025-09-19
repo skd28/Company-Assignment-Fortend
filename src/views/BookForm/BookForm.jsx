@@ -71,6 +71,13 @@ const BookForm = () => {
     { value: 'Biography', label: 'Biography' },
     { value: 'History', label: 'History' },
     { value: 'Dystopian', label: 'Dystopian' },
+    { value: 'Business', label: 'Business' },
+    { value: 'Productivity', label: 'Productivity' },
+    { value: 'Classic', label: 'Classic' },
+    { value: 'Memoir', label: 'Memoir' },
+    { value: 'Autobiography', label: 'Autobiography' },
+    { value: 'Philosophy', label: 'Philosophy' },
+
   ];
 
   const statusOptions = [
